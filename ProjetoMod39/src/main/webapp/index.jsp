@@ -1,0 +1,1 @@
+<h2>Bem-vindo! A aplicação está funcionando.</h2>
